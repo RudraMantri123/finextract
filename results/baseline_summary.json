@@ -1,0 +1,750 @@
+{
+  "main": {
+    "main_llama3.2_3b-instruct-q8_0": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.14859437751004015,
+      "numeric_exact_match": 0.20883534136546184,
+      "field_accuracy": {
+        "fiscal_year_end": 0.5943775100401606,
+        "currency": 0.7469879518072289,
+        "unit": 0.570281124497992,
+        "revenue": 0.6104417670682731,
+        "net_income": 0.3815261044176707,
+        "operating_income": 0.5140562248995983,
+        "diluted_eps": 0.7670682730923695,
+        "total_assets": 0.7791164658634538,
+        "cash_and_equivalents": 0.7469879518072289
+      },
+      "numeric_field_accuracy": 0.6331994645247657,
+      "value_recall": 0.3515358361774744,
+      "null_precision": 0.9941037735849056,
+      "null_recall": 0.7019150707743547,
+      "hallucination_rate": 0.2980849292256453,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 2.1160165419860277,
+      "latency_p95_s": 3.0226850328035653,
+      "ttft_p50_s": 0.426301749976119,
+      "ttft_p95_s": 1.2133387745940125,
+      "decode_tok_per_s_mean": 68.65360584434595,
+      "prompt_tokens_mean": 836.5943775100402,
+      "peak_ollama_rss_mb": 12378.7,
+      "ollama_ps_size_mb": 4576,
+      "quant": "Q8_0",
+      "params": "3.2B",
+      "model": "llama3.2:3b-instruct-q8_0",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.6976744186046512,
+          "value_recall": NaN,
+          "hallucination_rate": 0.13178294573643412
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.05555555555555555,
+          "value_recall": 0.18181818181818182,
+          "hallucination_rate": 0.09302325581395349
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.07142857142857142,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.2597402597402597
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.125,
+          "value_recall": 0.5253164556962026,
+          "hallucination_rate": 0.3914590747330961
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.09259259259259259,
+          "value_recall": 0.1509433962264151,
+          "hallucination_rate": 0.3486238532110092
+        }
+      }
+    },
+    "main_llama3.2_latest": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.15261044176706828,
+      "numeric_exact_match": 0.21686746987951808,
+      "field_accuracy": {
+        "fiscal_year_end": 0.6144578313253012,
+        "currency": 0.7550200803212851,
+        "unit": 0.42971887550200805,
+        "revenue": 0.642570281124498,
+        "net_income": 0.37751004016064255,
+        "operating_income": 0.5421686746987951,
+        "diluted_eps": 0.7871485943775101,
+        "total_assets": 0.7309236947791165,
+        "cash_and_equivalents": 0.7188755020080321
+      },
+      "numeric_field_accuracy": 0.6331994645247657,
+      "value_recall": 0.3378839590443686,
+      "null_precision": 0.9906432748538012,
+      "null_recall": 0.7052456286427977,
+      "hallucination_rate": 0.29475437135720234,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 1.6839992080058437,
+      "latency_p95_s": 2.599497249600245,
+      "ttft_p50_s": 0.41403312498005107,
+      "ttft_p95_s": 1.187365991412662,
+      "decode_tok_per_s_mean": 104.58627806537069,
+      "prompt_tokens_mean": 836.5943775100402,
+      "peak_ollama_rss_mb": 3078.0,
+      "ollama_ps_size_mb": 3238,
+      "quant": "Q4_K_M",
+      "params": "3.2B",
+      "model": "llama3.2:latest",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.6976744186046512,
+          "value_recall": NaN,
+          "hallucination_rate": 0.14728682170542637
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.05555555555555555,
+          "value_recall": 0.36363636363636365,
+          "hallucination_rate": 0.11627906976744186
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.07142857142857142,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.2857142857142857
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.15833333333333333,
+          "value_recall": 0.5063291139240507,
+          "hallucination_rate": 0.3718861209964413
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.05555555555555555,
+          "value_recall": 0.10377358490566038,
+          "hallucination_rate": 0.3440366972477064
+        }
+      }
+    },
+    "main_phi4-mini_latest": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.20080321285140562,
+      "numeric_exact_match": 0.39759036144578314,
+      "field_accuracy": {
+        "fiscal_year_end": 0.6224899598393574,
+        "currency": 0.7550200803212851,
+        "unit": 0.7068273092369478,
+        "revenue": 0.6987951807228916,
+        "net_income": 0.6506024096385542,
+        "operating_income": 0.8554216867469879,
+        "diluted_eps": 0.7911646586345381,
+        "total_assets": 0.9196787148594378,
+        "cash_and_equivalents": 0.8634538152610441
+      },
+      "numeric_field_accuracy": 0.7965194109772423,
+      "value_recall": 0.22866894197952217,
+      "null_precision": 0.9311774461028193,
+      "null_recall": 0.9350541215653622,
+      "hallucination_rate": 0.0649458784346378,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 2.146601832995657,
+      "latency_p95_s": 2.9968532830069305,
+      "ttft_p50_s": 0.47221045900369063,
+      "ttft_p95_s": 1.1770999167929403,
+      "decode_tok_per_s_mean": 87.34483406942414,
+      "prompt_tokens_mean": 813.2409638554217,
+      "peak_ollama_rss_mb": 7637.0,
+      "ollama_ps_size_mb": 3905,
+      "quant": "Q4_K_M",
+      "params": "3.8B",
+      "model": "phi4-mini:latest",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.9767441860465116,
+          "value_recall": NaN,
+          "hallucination_rate": 0.003875968992248062
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.3333333333333333,
+          "value_recall": 0.45454545454545453,
+          "hallucination_rate": 0.023255813953488372
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.42857142857142855,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.09090909090909091
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.2916666666666667,
+          "value_recall": 0.34810126582278483,
+          "hallucination_rate": 0.08718861209964412
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.18518518518518517,
+          "value_recall": 0.018867924528301886,
+          "hallucination_rate": 0.0871559633027523
+        }
+      }
+    },
+    "main_qwen3_8b": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.24497991967871485,
+      "numeric_exact_match": 0.5100401606425703,
+      "field_accuracy": {
+        "fiscal_year_end": 0.5020080321285141,
+        "currency": 0.6144578313253012,
+        "unit": 0.6706827309236948,
+        "revenue": 0.7991967871485943,
+        "net_income": 0.7911646586345381,
+        "operating_income": 0.7911646586345381,
+        "diluted_eps": 0.9116465863453815,
+        "total_assets": 0.9317269076305221,
+        "cash_and_equivalents": 0.9236947791164659
+      },
+      "numeric_field_accuracy": 0.85809906291834,
+      "value_recall": 0.8361774744027304,
+      "null_precision": 0.9990366088631984,
+      "null_recall": 0.8634471273938384,
+      "hallucination_rate": 0.13655287260616153,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 3.699919582984876,
+      "latency_p95_s": 18.206052134011404,
+      "ttft_p50_s": 1.4947584579931572,
+      "ttft_p95_s": 5.178883716819109,
+      "decode_tok_per_s_mean": 40.21526138616503,
+      "prompt_tokens_mean": 939.8353413654619,
+      "peak_ollama_rss_mb": 12805.5,
+      "ollama_ps_size_mb": 6250,
+      "quant": "Q4_K_M",
+      "params": "8.2B",
+      "model": "qwen3:8b",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.813953488372093,
+          "value_recall": NaN,
+          "hallucination_rate": 0.05813953488372093
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.0,
+          "value_recall": 0.18181818181818182,
+          "hallucination_rate": 0.03488372093023256
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.0,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.2077922077922078
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.5583333333333333,
+          "value_recall": 0.930379746835443,
+          "hallucination_rate": 0.1601423487544484
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.46296296296296297,
+          "value_recall": 0.8867924528301887,
+          "hallucination_rate": 0.1834862385321101
+        }
+      }
+    },
+    "noschema_llama3.2_latest": {
+      "n": 249,
+      "invalid_final": 249,
+      "example_exact_match": 0.285140562248996,
+      "numeric_exact_match": 0.3855421686746988,
+      "field_accuracy": {
+        "fiscal_year_end": 0.4859437751004016,
+        "currency": 0.3855421686746988,
+        "unit": 0.42570281124497994,
+        "revenue": 0.7028112449799196,
+        "net_income": 0.6626506024096386,
+        "operating_income": 0.9116465863453815,
+        "diluted_eps": 0.7550200803212851,
+        "total_assets": 0.9196787148594378,
+        "cash_and_equivalents": 0.8714859437751004
+      },
+      "numeric_field_accuracy": 0.8038821954484605,
+      "value_recall": 0.0,
+      "null_precision": 0.8038821954484605,
+      "null_recall": 1.0,
+      "hallucination_rate": 0.0,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 0.0,
+      "valid_final": 0.0,
+      "retries": 249,
+      "latency_p50_s": 2.4984415430226363,
+      "latency_p95_s": 4.210413384210551,
+      "ttft_p50_s": 0.4739604589994997,
+      "ttft_p95_s": 1.28684582458809,
+      "decode_tok_per_s_mean": 103.47438883589867,
+      "prompt_tokens_mean": 831.6572580645161,
+      "peak_ollama_rss_mb": 5849.3,
+      "ollama_ps_size_mb": 3238,
+      "quant": "Q4_K_M",
+      "params": "3.2B",
+      "model": "llama3.2:latest",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 1.0,
+          "value_recall": NaN,
+          "hallucination_rate": 0.0
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.1111111111111111,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.0
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.6428571428571429,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.0
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.225,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.0
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.2777777777777778,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.0
+        }
+      }
+    }
+  },
+  "temperature": {
+    "llama3.2_latest": {
+      "t0": {
+        "n": 50,
+        "example_exact_match": 0.14,
+        "numeric_field_accuracy": 0.63,
+        "valid_first": 1.0
+      },
+      "t07_runs": [
+        {
+          "n": 50,
+          "example_exact_match": 0.06,
+          "numeric_field_accuracy": 0.48,
+          "valid_first": 1.0
+        },
+        {
+          "n": 50,
+          "example_exact_match": 0.18,
+          "numeric_field_accuracy": 0.64,
+          "valid_first": 1.0
+        },
+        {
+          "n": 50,
+          "example_exact_match": 0.16,
+          "numeric_field_accuracy": 0.5866666666666667,
+          "valid_first": 1.0
+        }
+      ],
+      "t07_identical_across_seeds": 0.04
+    },
+    "phi4-mini_latest": {
+      "t0": {
+        "n": 50,
+        "example_exact_match": 0.16,
+        "numeric_field_accuracy": 0.7766666666666666,
+        "valid_first": 1.0
+      },
+      "t07_runs": [
+        {
+          "n": 50,
+          "example_exact_match": 0.18,
+          "numeric_field_accuracy": 0.7666666666666667,
+          "valid_first": 1.0
+        },
+        {
+          "n": 50,
+          "example_exact_match": 0.24,
+          "numeric_field_accuracy": 0.7866666666666666,
+          "valid_first": 1.0
+        },
+        {
+          "n": 50,
+          "example_exact_match": 0.22,
+          "numeric_field_accuracy": 0.7766666666666666,
+          "valid_first": 1.0
+        }
+      ],
+      "t07_identical_across_seeds": 0.18
+    },
+    "qwen3_8b": {
+      "t0": {
+        "n": 50,
+        "example_exact_match": 0.28,
+        "numeric_field_accuracy": 0.86,
+        "valid_first": 1.0
+      },
+      "t07_runs": [
+        {
+          "n": 50,
+          "example_exact_match": 0.28,
+          "numeric_field_accuracy": 0.86,
+          "valid_first": 1.0
+        },
+        {
+          "n": 50,
+          "example_exact_match": 0.3,
+          "numeric_field_accuracy": 0.8633333333333333,
+          "valid_first": 1.0
+        },
+        {
+          "n": 50,
+          "example_exact_match": 0.26,
+          "numeric_field_accuracy": 0.86,
+          "valid_first": 1.0
+        }
+      ],
+      "t07_identical_across_seeds": 0.94
+    }
+  },
+  "other": {
+    "noschema_llama3.2_latest_lenient": {
+      "n": 249,
+      "invalid_final": 13,
+      "example_exact_match": 0.1566265060240964,
+      "numeric_exact_match": 0.22088353413654618,
+      "field_accuracy": {
+        "fiscal_year_end": 0.5903614457831325,
+        "currency": 0.7389558232931727,
+        "unit": 0.42168674698795183,
+        "revenue": 0.6626506024096386,
+        "net_income": 0.37349397590361444,
+        "operating_income": 0.570281124497992,
+        "diluted_eps": 0.8032128514056225,
+        "total_assets": 0.7228915662650602,
+        "cash_and_equivalents": 0.7188755020080321
+      },
+      "numeric_field_accuracy": 0.64190093708166,
+      "value_recall": 0.2696245733788396,
+      "null_precision": 0.9649122807017544,
+      "null_recall": 0.7327227310574521,
+      "hallucination_rate": 0.2672772689425479,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "parsed": 0.9477911646586346
+    },
+    "timing_llama3.2_3b-instruct-q8_0": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.14859437751004015,
+      "numeric_exact_match": 0.20883534136546184,
+      "field_accuracy": {
+        "fiscal_year_end": 0.5943775100401606,
+        "currency": 0.7469879518072289,
+        "unit": 0.570281124497992,
+        "revenue": 0.6104417670682731,
+        "net_income": 0.3815261044176707,
+        "operating_income": 0.5140562248995983,
+        "diluted_eps": 0.7670682730923695,
+        "total_assets": 0.7791164658634538,
+        "cash_and_equivalents": 0.7469879518072289
+      },
+      "numeric_field_accuracy": 0.6331994645247657,
+      "value_recall": 0.3515358361774744,
+      "null_precision": 0.9941037735849056,
+      "null_recall": 0.7019150707743547,
+      "hallucination_rate": 0.2980849292256453,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 2.013448750018142,
+      "latency_p95_s": 2.7081836003926583,
+      "ttft_p50_s": 0.40009741598623805,
+      "ttft_p95_s": 1.0019642002007456,
+      "decode_tok_per_s_mean": 72.63188937086653,
+      "prompt_tokens_mean": 836.5943775100402,
+      "peak_ollama_rss_mb": 4432.0,
+      "ollama_ps_size_mb": 4576,
+      "quant": "Q8_0",
+      "params": "3.2B",
+      "model": "llama3.2:3b-instruct-q8_0",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.6976744186046512,
+          "value_recall": NaN,
+          "hallucination_rate": 0.13178294573643412
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.05555555555555555,
+          "value_recall": 0.18181818181818182,
+          "hallucination_rate": 0.09302325581395349
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.07142857142857142,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.2597402597402597
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.125,
+          "value_recall": 0.5253164556962026,
+          "hallucination_rate": 0.3914590747330961
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.09259259259259259,
+          "value_recall": 0.1509433962264151,
+          "hallucination_rate": 0.3486238532110092
+        }
+      }
+    },
+    "timing_llama3.2_latest": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.15261044176706828,
+      "numeric_exact_match": 0.21686746987951808,
+      "field_accuracy": {
+        "fiscal_year_end": 0.6144578313253012,
+        "currency": 0.7550200803212851,
+        "unit": 0.42971887550200805,
+        "revenue": 0.642570281124498,
+        "net_income": 0.37751004016064255,
+        "operating_income": 0.5421686746987951,
+        "diluted_eps": 0.7871485943775101,
+        "total_assets": 0.7309236947791165,
+        "cash_and_equivalents": 0.7188755020080321
+      },
+      "numeric_field_accuracy": 0.6331994645247657,
+      "value_recall": 0.3378839590443686,
+      "null_precision": 0.9906432748538012,
+      "null_recall": 0.7052456286427977,
+      "hallucination_rate": 0.29475437135720234,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 1.6257540000078734,
+      "latency_p95_s": 2.350906000193208,
+      "ttft_p50_s": 0.39791374999913387,
+      "ttft_p95_s": 1.02920340859564,
+      "decode_tok_per_s_mean": 107.46746786812757,
+      "prompt_tokens_mean": 836.5943775100402,
+      "peak_ollama_rss_mb": 3160.4,
+      "ollama_ps_size_mb": 3238,
+      "quant": "Q4_K_M",
+      "params": "3.2B",
+      "model": "llama3.2:latest",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.6976744186046512,
+          "value_recall": NaN,
+          "hallucination_rate": 0.14728682170542637
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.05555555555555555,
+          "value_recall": 0.36363636363636365,
+          "hallucination_rate": 0.11627906976744186
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.07142857142857142,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.2857142857142857
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.15833333333333333,
+          "value_recall": 0.5063291139240507,
+          "hallucination_rate": 0.3718861209964413
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.05555555555555555,
+          "value_recall": 0.10377358490566038,
+          "hallucination_rate": 0.3440366972477064
+        }
+      }
+    },
+    "timing_phi4-mini_latest": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.20080321285140562,
+      "numeric_exact_match": 0.39759036144578314,
+      "field_accuracy": {
+        "fiscal_year_end": 0.6224899598393574,
+        "currency": 0.7550200803212851,
+        "unit": 0.7068273092369478,
+        "revenue": 0.6987951807228916,
+        "net_income": 0.6506024096385542,
+        "operating_income": 0.8554216867469879,
+        "diluted_eps": 0.7911646586345381,
+        "total_assets": 0.9196787148594378,
+        "cash_and_equivalents": 0.8634538152610441
+      },
+      "numeric_field_accuracy": 0.7965194109772423,
+      "value_recall": 0.22866894197952217,
+      "null_precision": 0.9311774461028193,
+      "null_recall": 0.9350541215653622,
+      "hallucination_rate": 0.0649458784346378,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 2.149046125006862,
+      "latency_p95_s": 2.9327568919979967,
+      "ttft_p50_s": 0.45855650000157766,
+      "ttft_p95_s": 1.1735422170022503,
+      "decode_tok_per_s_mean": 88.30908750352783,
+      "prompt_tokens_mean": 813.2409638554217,
+      "peak_ollama_rss_mb": 3555.2,
+      "ollama_ps_size_mb": 3905,
+      "quant": "Q4_K_M",
+      "params": "3.8B",
+      "model": "phi4-mini:latest",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.9767441860465116,
+          "value_recall": NaN,
+          "hallucination_rate": 0.003875968992248062
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.3333333333333333,
+          "value_recall": 0.45454545454545453,
+          "hallucination_rate": 0.023255813953488372
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.42857142857142855,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.09090909090909091
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.2916666666666667,
+          "value_recall": 0.34810126582278483,
+          "hallucination_rate": 0.08718861209964412
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.18518518518518517,
+          "value_recall": 0.018867924528301886,
+          "hallucination_rate": 0.0871559633027523
+        }
+      }
+    },
+    "timing_qwen3_8b": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.24497991967871485,
+      "numeric_exact_match": 0.5100401606425703,
+      "field_accuracy": {
+        "fiscal_year_end": 0.5020080321285141,
+        "currency": 0.6144578313253012,
+        "unit": 0.6706827309236948,
+        "revenue": 0.7991967871485943,
+        "net_income": 0.7911646586345381,
+        "operating_income": 0.7911646586345381,
+        "diluted_eps": 0.9116465863453815,
+        "total_assets": 0.9317269076305221,
+        "cash_and_equivalents": 0.9236947791164659
+      },
+      "numeric_field_accuracy": 0.85809906291834,
+      "value_recall": 0.8361774744027304,
+      "null_precision": 0.9990366088631984,
+      "null_recall": 0.8634471273938384,
+      "hallucination_rate": 0.13655287260616153,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 3.4114761669770814,
+      "latency_p95_s": 6.023122391995275,
+      "ttft_p50_s": 1.343495916982647,
+      "ttft_p95_s": 3.9627827168034857,
+      "decode_tok_per_s_mean": 47.35617249853914,
+      "prompt_tokens_mean": 939.8353413654619,
+      "peak_ollama_rss_mb": 8675.1,
+      "ollama_ps_size_mb": 6250,
+      "quant": "Q4_K_M",
+      "params": "8.2B",
+      "model": "qwen3:8b",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.813953488372093,
+          "value_recall": NaN,
+          "hallucination_rate": 0.05813953488372093
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.0,
+          "value_recall": 0.18181818181818182,
+          "hallucination_rate": 0.03488372093023256
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.0,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.2077922077922078
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.5583333333333333,
+          "value_recall": 0.930379746835443,
+          "hallucination_rate": 0.1601423487544484
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.46296296296296297,
+          "value_recall": 0.8867924528301887,
+          "hallucination_rate": 0.1834862385321101
+        }
+      }
+    }
+  }
+}

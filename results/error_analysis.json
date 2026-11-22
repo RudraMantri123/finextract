@@ -1,0 +1,41 @@
+{
+  "main_llama3.2_3b-instruct-q8_0": {
+    "wrong_cell": 57,
+    "halluc_copied": 115,
+    "halluc_invented": 243,
+    "other": 95,
+    "unit_conversion": 25,
+    "missed": 5,
+    "sign": 8
+  },
+  "main_llama3.2_latest": {
+    "wrong_cell": 62,
+    "halluc_copied": 116,
+    "other": 87,
+    "halluc_invented": 238,
+    "unit_conversion": 30,
+    "missed": 8,
+    "sign": 7
+  },
+  "main_phi4-mini_latest": {
+    "unit_conversion": 38,
+    "missed": 83,
+    "wrong_cell": 42,
+    "halluc_copied": 39,
+    "halluc_invented": 39,
+    "other": 61,
+    "sign": 2
+  },
+  "main_qwen3_8b": {
+    "other": 19,
+    "halluc_invented": 50,
+    "halluc_copied": 114,
+    "unit_conversion": 4,
+    "wrong_cell": 22,
+    "missed": 1,
+    "sign": 2
+  },
+  "noschema_llama3.2_latest": {
+    "missed": 293
+  }
+}

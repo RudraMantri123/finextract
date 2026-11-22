@@ -1,0 +1,130 @@
+[timing_qwen3_8b] 25/249 75s
+[timing_qwen3_8b] 50/249 151s
+[timing_qwen3_8b] 75/249 233s
+[timing_qwen3_8b] 100/249 332s
+[timing_qwen3_8b] 125/249 434s
+[timing_qwen3_8b] 150/249 542s
+[timing_qwen3_8b] 175/249 657s
+[timing_qwen3_8b] 200/249 2794s
+[timing_qwen3_8b] 225/249 2944s
+{
+  "tag": "timing_qwen3_8b",
+  "model": "qwen3:8b",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 8675.1,
+  "api_ps": [
+    {
+      "name": "qwen3:8b",
+      "model": "qwen3:8b",
+      "size": 6553210912,
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "8.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-22T13:59:38.129713+05:30",
+      "size_vram": 6553210912,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 3022.1
+}
+[timing_llama3.2_latest] 25/249 41s
+[timing_llama3.2_latest] 50/249 81s
+[timing_llama3.2_latest] 75/249 120s
+[timing_llama3.2_latest] 100/249 164s
+[timing_llama3.2_latest] 125/249 207s
+[timing_llama3.2_latest] 150/249 252s
+[timing_llama3.2_latest] 175/249 298s
+[timing_llama3.2_latest] 200/249 342s
+[timing_llama3.2_latest] 225/249 388s
+{
+  "tag": "timing_llama3.2_latest",
+  "model": "llama3.2:latest",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 3160.4,
+  "api_ps": [
+    {
+      "name": "llama3.2:latest",
+      "model": "llama3.2:latest",
+      "size": 3395661824,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-22T14:06:49.225187+05:30",
+      "size_vram": 3395661824,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 429.5
+}
+[timing_phi4-mini_latest] 25/249 53s
+[timing_phi4-mini_latest] 50/249 105s
+[timing_phi4-mini_latest] 75/249 158s
+[timing_phi4-mini_latest] 100/249 215s
+[timing_phi4-mini_latest] 125/249 270s
+[timing_phi4-mini_latest] 150/249 327s
+[timing_phi4-mini_latest] 175/249 385s
+[timing_phi4-mini_latest] 200/249 442s
+[timing_phi4-mini_latest] 225/249 501s
+{
+  "tag": "timing_phi4-mini_latest",
+  "model": "phi4-mini:latest",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 3555.2,
+  "api_ps": [
+    {
+      "name": "phi4-mini:latest",
+      "model": "phi4-mini:latest",
+      "size": 4094235648,
+      "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-22T14:16:06.374163+05:30",
+      "size_vram": 4094235648,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 555.4
+}
+[timing_llama3.2_3b-instruct-q8_0] 25/249 50s
+[timing_llama3.2_3b-instruct-q8_0] 50/249 98s
+[timing_llama3.2_3b-instruct-q8_0] 75/249 146s
+[timing_llama3.2_3b-instruct-q8_0] 100/249 199s
+[timing_llama3.2_3b-instruct-q8_0] 125/249 251s
+[timing_llama3.2_3b-instruct-q8_0] 150/249 306s
+[timing_llama3.2_3b-instruct-q8_0] 175/249 360s

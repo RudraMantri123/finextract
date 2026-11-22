@@ -1,0 +1,18 @@
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# raw SEC downloads and intermediate text (rebuildable, large)
+data/raw/
+data/interim/
+
+# fine-tuning outputs (adapters, checkpoints, DPO pairs)
+runs/
+data/dpo/
+*.safetensors
+*.gguf
+*.bin

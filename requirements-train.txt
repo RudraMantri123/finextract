@@ -1,0 +1,10 @@
+# GPU fine-tuning (Colab / Kaggle). Not installed in the local .venv.
+torch>=2.4
+transformers>=4.51   # Qwen3 support
+trl>=0.20            # prompt-completion SFT with completion_only_loss, DPO adapters
+peft>=0.15
+bitsandbytes>=0.45
+accelerate>=1.0
+datasets>=3.0
+requests>=2.31
+pydantic>=2.7

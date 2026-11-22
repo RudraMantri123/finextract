@@ -1,0 +1,233 @@
+{
+  "train": {
+    "examples": 2121,
+    "companies": 39,
+    "filings": 117,
+    "tickers": [
+      "ABBV",
+      "ABT",
+      "ADBE",
+      "AMD",
+      "BAC",
+      "CAT",
+      "CMCSA",
+      "COP",
+      "CRM",
+      "CSCO",
+      "CVX",
+      "DE",
+      "GOOGL",
+      "HD",
+      "IBM",
+      "JPM",
+      "KO",
+      "LLY",
+      "LMT",
+      "LOW",
+      "MCD",
+      "META",
+      "MMM",
+      "MS",
+      "MSFT",
+      "NEE",
+      "NKE",
+      "NVDA",
+      "PG",
+      "SBUX",
+      "T",
+      "TGT",
+      "TMO",
+      "TSLA",
+      "TXN",
+      "UNH",
+      "UPS",
+      "VZ",
+      "WFC"
+    ],
+    "variants": {
+      "distractor": 351,
+      "table_prior_year": 455,
+      "table": 1034,
+      "narrative": 169,
+      "narrative_prior_year": 112
+    },
+    "all_numeric_null": 754,
+    "non_null": {
+      "fiscal_year_end": 1217,
+      "currency": 1367,
+      "unit": 1322,
+      "revenue": 606,
+      "net_income": 765,
+      "operating_income": 403,
+      "diluted_eps": 517,
+      "total_assets": 207,
+      "cash_and_equivalents": 318
+    },
+    "null_rate": {
+      "fiscal_year_end": 0.4262140499764262,
+      "currency": 0.3554926921263555,
+      "unit": 0.37670909948137676,
+      "revenue": 0.7142857142857143,
+      "net_income": 0.6393210749646393,
+      "operating_income": 0.8099952852428101,
+      "diluted_eps": 0.7562470532767562,
+      "total_assets": 0.9024045261669024,
+      "cash_and_equivalents": 0.8500707213578501
+    },
+    "units": {
+      "None": 799,
+      "millions": 1157,
+      "billions": 165
+    },
+    "negative_values": 7,
+    "passage_chars_mean": 1500.7817067421029,
+    "passage_chars_max": 4990,
+    "concepts": {
+      "NetIncomeLoss": 749,
+      "EarningsPerShareDiluted": 517,
+      "Assets": 207,
+      "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": 68,
+      "Revenues": 316,
+      "OperatingIncomeLoss": 403,
+      "CashAndCashEquivalentsAtCarryingValue": 250,
+      "RevenueFromContractWithCustomerExcludingAssessedTax": 262,
+      "ProfitLoss": 16,
+      "RevenuesNetOfInterestExpense": 22,
+      "RevenueFromContractWithCustomerIncludingAssessedTax": 6
+    }
+  },
+  "val": {
+    "examples": 376,
+    "companies": 7,
+    "filings": 21,
+    "tickers": [
+      "AXP",
+      "DUK",
+      "JNJ",
+      "NFLX",
+      "ORCL",
+      "RTX",
+      "WMT"
+    ],
+    "variants": {
+      "table": 193,
+      "distractor": 63,
+      "table_prior_year": 83,
+      "narrative_prior_year": 15,
+      "narrative": 22
+    },
+    "all_numeric_null": 132,
+    "non_null": {
+      "fiscal_year_end": 243,
+      "currency": 244,
+      "unit": 230,
+      "revenue": 80,
+      "net_income": 136,
+      "operating_income": 62,
+      "diluted_eps": 95,
+      "total_assets": 28,
+      "cash_and_equivalents": 62
+    },
+    "null_rate": {
+      "fiscal_year_end": 0.3537234042553191,
+      "currency": 0.35106382978723405,
+      "unit": 0.38829787234042556,
+      "revenue": 0.7872340425531915,
+      "net_income": 0.6382978723404256,
+      "operating_income": 0.8351063829787234,
+      "diluted_eps": 0.7473404255319149,
+      "total_assets": 0.925531914893617,
+      "cash_and_equivalents": 0.8351063829787234
+    },
+    "units": {
+      "millions": 173,
+      "None": 146,
+      "thousands": 39,
+      "billions": 18
+    },
+    "negative_values": 0,
+    "passage_chars_mean": 1528.9813829787233,
+    "passage_chars_max": 3843,
+    "concepts": {
+      "OperatingIncomeLoss": 62,
+      "Revenues": 48,
+      "NetIncomeLoss": 136,
+      "EarningsPerShareDiluted": 95,
+      "RevenuesNetOfInterestExpense": 17,
+      "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": 16,
+      "RevenueFromContractWithCustomerExcludingAssessedTax": 12,
+      "CashAndCashEquivalentsAtCarryingValue": 46,
+      "Assets": 28,
+      "RevenueFromContractWithCustomerIncludingAssessedTax": 3
+    }
+  },
+  "test": {
+    "examples": 681,
+    "companies": 13,
+    "filings": 39,
+    "tickers": [
+      "AAPL",
+      "AMZN",
+      "COST",
+      "DIS",
+      "GE",
+      "GS",
+      "HON",
+      "INTC",
+      "MRK",
+      "PEP",
+      "PFE",
+      "QCOM",
+      "XOM"
+    ],
+    "variants": {
+      "table_prior_year": 148,
+      "distractor": 117,
+      "table": 328,
+      "narrative_prior_year": 39,
+      "narrative": 49
+    },
+    "all_numeric_null": 261,
+    "non_null": {
+      "fiscal_year_end": 332,
+      "currency": 420,
+      "unit": 399,
+      "revenue": 197,
+      "net_income": 212,
+      "operating_income": 64,
+      "diluted_eps": 150,
+      "total_assets": 80,
+      "cash_and_equivalents": 89
+    },
+    "null_rate": {
+      "fiscal_year_end": 0.5124816446402349,
+      "currency": 0.3832599118942731,
+      "unit": 0.41409691629955947,
+      "revenue": 0.71071953010279,
+      "net_income": 0.6886930983847284,
+      "operating_income": 0.9060205580029369,
+      "diluted_eps": 0.7797356828193833,
+      "total_assets": 0.882525697503671,
+      "cash_and_equivalents": 0.869309838472834
+    },
+    "units": {
+      "None": 282,
+      "millions": 342,
+      "billions": 57
+    },
+    "negative_values": 14,
+    "passage_chars_mean": 1528.7371512481645,
+    "passage_chars_max": 4784,
+    "concepts": {
+      "Revenues": 96,
+      "NetIncomeLoss": 212,
+      "EarningsPerShareDiluted": 150,
+      "RevenueFromContractWithCustomerExcludingAssessedTax": 79,
+      "CashAndCashEquivalentsAtCarryingValue": 79,
+      "Assets": 80,
+      "OperatingIncomeLoss": 64,
+      "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": 10,
+      "RevenuesNetOfInterestExpense": 22
+    }
+  }
+}

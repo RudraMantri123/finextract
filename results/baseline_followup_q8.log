@@ -1,0 +1,41 @@
+[timing_llama3.2_3b-instruct-q8_0] 25/249 50s
+[timing_llama3.2_3b-instruct-q8_0] 50/249 99s
+[timing_llama3.2_3b-instruct-q8_0] 75/249 148s
+[timing_llama3.2_3b-instruct-q8_0] 100/249 201s
+[timing_llama3.2_3b-instruct-q8_0] 125/249 253s
+[timing_llama3.2_3b-instruct-q8_0] 150/249 307s
+[timing_llama3.2_3b-instruct-q8_0] 175/249 362s
+[timing_llama3.2_3b-instruct-q8_0] 200/249 416s
+[timing_llama3.2_3b-instruct-q8_0] 225/249 471s
+{
+  "tag": "timing_llama3.2_3b-instruct-q8_0",
+  "model": "llama3.2:3b-instruct-q8_0",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 4432.0,
+  "api_ps": [
+    {
+      "name": "llama3.2:3b-instruct-q8_0",
+      "model": "llama3.2:3b-instruct-q8_0",
+      "size": 4798183424,
+      "digest": "e410b836fe6132b8c5e09bd83156dab0ce2c19f371e0bce2d77e993f8a65241a",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q8_0"
+      },
+      "expires_at": "2026-11-23T00:38:06.139899+05:30",
+      "size_vram": 4798183424,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 521.8
+}

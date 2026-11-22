@@ -1,0 +1,36 @@
+[project]
+name = "finextract"
+version = "0.1.0"
+description = "Structured JSON extraction of financial figures from SEC 10-K text: XBRL-aligned dataset, local-model baseline, fine-tuning scripts."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["requests>=2.31", "beautifulsoup4>=4.12", "lxml>=5.0", "pydantic>=2.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5", "black>=24.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/finextract/prompts.py" = ["E501"]  # prompt text is kept verbatim
+"tests/*" = ["E501"]
+"scripts/summarize_baseline.py" = ["E501"]  # Markdown table rows
+
+[tool.black]
+line-length = 110

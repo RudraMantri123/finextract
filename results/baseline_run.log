@@ -1,0 +1,614 @@
+[main_llama3.2_latest] 25/249 41s
+[main_llama3.2_latest] 50/249 81s
+[main_llama3.2_latest] 75/249 121s
+[main_llama3.2_latest] 100/249 168s
+[main_llama3.2_latest] 125/249 214s
+[main_llama3.2_latest] 150/249 265s
+[main_llama3.2_latest] 175/249 315s
+[main_llama3.2_latest] 200/249 361s
+[main_llama3.2_latest] 225/249 407s
+{
+  "tag": "main_llama3.2_latest",
+  "model": "llama3.2:latest",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 3078.0,
+  "api_ps": [
+    {
+      "name": "llama3.2:latest",
+      "model": "llama3.2:latest",
+      "size": 3395661824,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-21T22:46:15.76667+05:30",
+      "size_vram": 3395661824,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 449.0
+}
+[main_phi4-mini_latest] 25/249 53s
+[main_phi4-mini_latest] 50/249 106s
+[main_phi4-mini_latest] 75/249 158s
+[main_phi4-mini_latest] 100/249 215s
+[main_phi4-mini_latest] 125/249 272s
+[main_phi4-mini_latest] 150/249 328s
+[main_phi4-mini_latest] 175/249 387s
+[main_phi4-mini_latest] 200/249 444s
+[main_phi4-mini_latest] 225/249 504s
+{
+  "tag": "main_phi4-mini_latest",
+  "model": "phi4-mini:latest",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 7637.0,
+  "api_ps": [
+    {
+      "name": "phi4-mini:latest",
+      "model": "phi4-mini:latest",
+      "size": 4094235648,
+      "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-21T22:55:38.195965+05:30",
+      "size_vram": 4094235648,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 559.9
+}
+[main_qwen3_8b] 25/249 76s
+[main_qwen3_8b] 50/249 153s
+[main_qwen3_8b] 75/249 232s
+[main_qwen3_8b] 100/249 325s
+[main_qwen3_8b] 125/249 488s
+[main_qwen3_8b] 150/249 875s
+[main_qwen3_8b] 175/249 1213s
+[main_qwen3_8b] 200/249 1311s
+[main_qwen3_8b] 225/249 1412s
+{
+  "tag": "main_qwen3_8b",
+  "model": "qwen3:8b",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 12805.5,
+  "api_ps": [
+    {
+      "name": "qwen3:8b",
+      "model": "qwen3:8b",
+      "size": 6553210912,
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "8.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-21T23:20:53.494198+05:30",
+      "size_vram": 6553210912,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 1504.5
+}
+[main_llama3.2_3b-instruct-q8_0] 25/249 52s
+[main_llama3.2_3b-instruct-q8_0] 50/249 103s
+[main_llama3.2_3b-instruct-q8_0] 75/249 153s
+[main_llama3.2_3b-instruct-q8_0] 100/249 210s
+[main_llama3.2_3b-instruct-q8_0] 125/249 267s
+[main_llama3.2_3b-instruct-q8_0] 150/249 324s
+[main_llama3.2_3b-instruct-q8_0] 175/249 381s
+[main_llama3.2_3b-instruct-q8_0] 200/249 438s
+[main_llama3.2_3b-instruct-q8_0] 225/249 496s
+{
+  "tag": "main_llama3.2_3b-instruct-q8_0",
+  "model": "llama3.2:3b-instruct-q8_0",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 12378.7,
+  "api_ps": [
+    {
+      "name": "llama3.2:3b-instruct-q8_0",
+      "model": "llama3.2:3b-instruct-q8_0",
+      "size": 4798183424,
+      "digest": "e410b836fe6132b8c5e09bd83156dab0ce2c19f371e0bce2d77e993f8a65241a",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q8_0"
+      },
+      "expires_at": "2026-11-21T23:30:06.670184+05:30",
+      "size_vram": 4798183424,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 550.3
+}
+[noschema_llama3.2_latest] 25/249 60s
+[noschema_llama3.2_latest] 50/249 120s
+[noschema_llama3.2_latest] 75/249 186s
+[noschema_llama3.2_latest] 100/249 262s
+[noschema_llama3.2_latest] 125/249 330s
+[noschema_llama3.2_latest] 150/249 400s
+[noschema_llama3.2_latest] 175/249 466s
+[noschema_llama3.2_latest] 200/249 537s
+[noschema_llama3.2_latest] 225/249 603s
+{
+  "tag": "noschema_llama3.2_latest",
+  "model": "llama3.2:latest",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "none",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 5849.3,
+  "api_ps": [
+    {
+      "name": "llama3.2:latest",
+      "model": "llama3.2:latest",
+      "size": 3395661824,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-21T23:41:15.204526+05:30",
+      "size_vram": 3395661824,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 667.1
+}
+[temp_llama3.2_latest_t0] 25/50 44s
+[temp_llama3.2_latest_t0] 50/50 93s
+{
+  "tag": "temp_llama3.2_latest_t0",
+  "model": "llama3.2:latest",
+  "n": 50,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 4921.5,
+  "api_ps": [
+    {
+      "name": "llama3.2:latest",
+      "model": "llama3.2:latest",
+      "size": 3395661824,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-21T23:42:48.987164+05:30",
+      "size_vram": 3395661824,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 93.4
+}
+[temp_llama3.2_latest_t07_s1] 25/50 43s
+[temp_llama3.2_latest_t07_s1] 50/50 88s
+{
+  "tag": "temp_llama3.2_latest_t07_s1",
+  "model": "llama3.2:latest",
+  "n": 50,
+  "temperature": 0.7,
+  "seed": 1,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 4929.0,
+  "api_ps": [
+    {
+      "name": "llama3.2:latest",
+      "model": "llama3.2:latest",
+      "size": 3395661824,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-21T23:44:17.743011+05:30",
+      "size_vram": 3395661824,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 88.4
+}
+[temp_llama3.2_latest_t07_s2] 25/50 44s
+[temp_llama3.2_latest_t07_s2] 50/50 92s
+{
+  "tag": "temp_llama3.2_latest_t07_s2",
+  "model": "llama3.2:latest",
+  "n": 50,
+  "temperature": 0.7,
+  "seed": 2,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 4589.0,
+  "api_ps": [
+    {
+      "name": "llama3.2:latest",
+      "model": "llama3.2:latest",
+      "size": 3395661824,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-21T23:45:50.016375+05:30",
+      "size_vram": 3395661824,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 91.9
+}
+[temp_llama3.2_latest_t07_s3] 25/50 44s
+[temp_llama3.2_latest_t07_s3] 50/50 91s
+{
+  "tag": "temp_llama3.2_latest_t07_s3",
+  "model": "llama3.2:latest",
+  "n": 50,
+  "temperature": 0.7,
+  "seed": 3,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 4589.4,
+  "api_ps": [
+    {
+      "name": "llama3.2:latest",
+      "model": "llama3.2:latest",
+      "size": 3395661824,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-21T23:47:21.527108+05:30",
+      "size_vram": 3395661824,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 91.2
+}
+[temp_phi4-mini_latest_t0] 25/50 56s
+[temp_phi4-mini_latest_t0] 50/50 119s
+{
+  "tag": "temp_phi4-mini_latest_t0",
+  "model": "phi4-mini:latest",
+  "n": 50,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 5074.8,
+  "api_ps": [
+    {
+      "name": "phi4-mini:latest",
+      "model": "phi4-mini:latest",
+      "size": 4094235648,
+      "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-21T23:49:22.465753+05:30",
+      "size_vram": 4094235648,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 119.2
+}
+[temp_phi4-mini_latest_t07_s1] 25/50 64s
+[temp_phi4-mini_latest_t07_s1] 50/50 161s
+{
+  "tag": "temp_phi4-mini_latest_t07_s1",
+  "model": "phi4-mini:latest",
+  "n": 50,
+  "temperature": 0.7,
+  "seed": 1,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 6831.1,
+  "api_ps": [
+    {
+      "name": "phi4-mini:latest",
+      "model": "phi4-mini:latest",
+      "size": 4094235648,
+      "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-21T23:52:03.779347+05:30",
+      "size_vram": 4094235648,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 161.0
+}
+[temp_phi4-mini_latest_t07_s2] 25/50 228s
+[temp_phi4-mini_latest_t07_s2] 50/50 598s
+{
+  "tag": "temp_phi4-mini_latest_t07_s2",
+  "model": "phi4-mini:latest",
+  "n": 50,
+  "temperature": 0.7,
+  "seed": 2,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 7757.2,
+  "api_ps": [
+    {
+      "name": "phi4-mini:latest",
+      "model": "phi4-mini:latest",
+      "size": 4094235648,
+      "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-22T00:02:01.733271+05:30",
+      "size_vram": 4094235648,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 597.6
+}
+[temp_phi4-mini_latest_t07_s3] 25/50 45204s
+[temp_phi4-mini_latest_t07_s3] 50/50 45455s
+{
+  "tag": "temp_phi4-mini_latest_t07_s3",
+  "model": "phi4-mini:latest",
+  "n": 50,
+  "temperature": 0.7,
+  "seed": 3,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 10014.5,
+  "api_ps": [
+    {
+      "name": "phi4-mini:latest",
+      "model": "phi4-mini:latest",
+      "size": 4094235648,
+      "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-22T12:39:37.436493+05:30",
+      "size_vram": 4094235648,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 45454.6
+}
+[temp_qwen3_8b_t0] 25/50 347s
+[temp_qwen3_8b_t0] 50/50 611s
+{
+  "tag": "temp_qwen3_8b_t0",
+  "model": "qwen3:8b",
+  "n": 50,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 10605.0,
+  "api_ps": [
+    {
+      "name": "qwen3:8b",
+      "model": "qwen3:8b",
+      "size": 6553210912,
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "8.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-22T12:49:51.305347+05:30",
+      "size_vram": 6553210912,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 610.5
+}
+[temp_qwen3_8b_t07_s1] 25/50 243s
+[temp_qwen3_8b_t07_s1] 50/50 625s
+{
+  "tag": "temp_qwen3_8b_t07_s1",
+  "model": "qwen3:8b",
+  "n": 50,
+  "temperature": 0.7,
+  "seed": 1,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 10660.1,
+  "api_ps": [
+    {
+      "name": "qwen3:8b",
+      "model": "qwen3:8b",
+      "size": 6553210912,
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "8.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-22T13:00:16.767821+05:30",
+      "size_vram": 6553210912,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 625.0
+}
+[temp_qwen3_8b_t07_s2] 25/50 250s
+[temp_qwen3_8b_t07_s2] 50/50 351s
+{
+  "tag": "temp_qwen3_8b_t07_s2",
+  "model": "qwen3:8b",
+  "n": 50,
+  "temperature": 0.7,
+  "seed": 2,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 10600.8,
+  "api_ps": [
+    {
+      "name": "qwen3:8b",
+      "model": "qwen3:8b",
+      "size": 6553210912,
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "8.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-22T13:06:08.21552+05:30",
+      "size_vram": 6553210912,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 350.6
+}
+[temp_qwen3_8b_t07_s3] 25/50 83s
+[temp_qwen3_8b_t07_s3] 50/50 173s
+{
+  "tag": "temp_qwen3_8b_t07_s3",
+  "model": "qwen3:8b",
+  "n": 50,
+  "temperature": 0.7,
+  "seed": 3,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 10500.3,
+  "api_ps": [
+    {
+      "name": "qwen3:8b",
+      "model": "qwen3:8b",
+      "size": 6553210912,
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "8.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-22T13:09:01.701862+05:30",
+      "size_vram": 6553210912,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 173.0
+}
+BASELINE_DONE
