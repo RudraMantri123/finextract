@@ -1,5 +1,75 @@
 {
   "main": {
+    "main_llama3.2_3b-instruct-q5_K_M": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.13253012048192772,
+      "numeric_exact_match": 0.1927710843373494,
+      "field_accuracy": {
+        "fiscal_year_end": 0.5863453815261044,
+        "currency": 0.7469879518072289,
+        "unit": 0.570281124497992,
+        "revenue": 0.5381526104417671,
+        "net_income": 0.3493975903614458,
+        "operating_income": 0.44176706827309237,
+        "diluted_eps": 0.7108433734939759,
+        "total_assets": 0.7751004016064257,
+        "cash_and_equivalents": 0.7309236947791165
+      },
+      "numeric_field_accuracy": 0.5910307898259706,
+      "value_recall": 0.3515358361774744,
+      "null_precision": 0.9948979591836735,
+      "null_recall": 0.649458784346378,
+      "hallucination_rate": 0.350541215653622,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 1.8162809580098838,
+      "latency_p95_s": 2.680336299998453,
+      "ttft_p50_s": 0.42578874999890104,
+      "ttft_p95_s": 1.0904868331912438,
+      "decode_tok_per_s_mean": 92.4109010867822,
+      "prompt_tokens_mean": 836.5943775100402,
+      "peak_ollama_rss_mb": 3371.9,
+      "ollama_ps_size_mb": 3527,
+      "quant": "Q5_K_M",
+      "params": "3.2B",
+      "model": "llama3.2:3b-instruct-q5_K_M",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.6744186046511628,
+          "value_recall": NaN,
+          "hallucination_rate": 0.1511627906976744
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.05555555555555555,
+          "value_recall": 0.09090909090909091,
+          "hallucination_rate": 0.11627906976744186
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.0,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.2987012987012987
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.10833333333333334,
+          "value_recall": 0.5443037974683544,
+          "hallucination_rate": 0.4697508896797153
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.09259259259259259,
+          "value_recall": 0.14150943396226415,
+          "hallucination_rate": 0.38990825688073394
+        }
+      }
+    },
     "main_llama3.2_3b-instruct-q8_0": {
       "n": 249,
       "invalid_final": 0,
@@ -137,6 +207,76 @@
           "numeric_exact_match": 0.05555555555555555,
           "value_recall": 0.10377358490566038,
           "hallucination_rate": 0.3440366972477064
+        }
+      }
+    },
+    "main_mistral_7b-instruct": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.24096385542168675,
+      "numeric_exact_match": 0.46184738955823296,
+      "field_accuracy": {
+        "fiscal_year_end": 0.5502008032128514,
+        "currency": 0.6586345381526104,
+        "unit": 0.6867469879518072,
+        "revenue": 0.8433734939759037,
+        "net_income": 0.7389558232931727,
+        "operating_income": 0.8835341365461847,
+        "diluted_eps": 0.8514056224899599,
+        "total_assets": 0.8674698795180723,
+        "cash_and_equivalents": 0.8795180722891566
+      },
+      "numeric_field_accuracy": 0.8440428380187416,
+      "value_recall": 0.7235494880546075,
+      "null_precision": 0.997148288973384,
+      "null_recall": 0.8734388009991674,
+      "hallucination_rate": 0.12656119900083265,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 3.230320041999221,
+      "latency_p95_s": 5.523165658605285,
+      "ttft_p50_s": 1.119477750005899,
+      "ttft_p95_s": 3.1875346999906466,
+      "decode_tok_per_s_mean": 55.90053683747485,
+      "prompt_tokens_mean": 1033.7469879518073,
+      "peak_ollama_rss_mb": 5285.4,
+      "ollama_ps_size_mb": 5682,
+      "quant": "Q4_K_M",
+      "params": "7.2B",
+      "model": "mistral:7b-instruct",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.6976744186046512,
+          "value_recall": NaN,
+          "hallucination_rate": 0.08139534883720931
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.4444444444444444,
+          "value_recall": 0.6363636363636364,
+          "hallucination_rate": 0.03488372093023256
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.0,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.22077922077922077
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.4666666666666667,
+          "value_recall": 0.8607594936708861,
+          "hallucination_rate": 0.14056939501779359
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.3888888888888889,
+          "value_recall": 0.5849056603773585,
+          "hallucination_rate": 0.14678899082568808
         }
       }
     },
@@ -379,7 +519,48 @@
           "valid_first": 1.0
         }
       ],
-      "t07_identical_across_seeds": 0.04
+      "t07_identical_across_seeds": 0.04,
+      "t07_example_exact_match_mean": 0.13333333333333333,
+      "t07_example_exact_match_sd": 0.06429100507328636,
+      "t07_numeric_field_accuracy_mean": 0.5688888888888889,
+      "t07_numeric_field_accuracy_sd": 0.08146801235477051,
+      "t07_valid_first_mean": 1.0,
+      "t07_valid_first_sd": 0.0
+    },
+    "mistral_7b-instruct": {
+      "t0": {
+        "n": 50,
+        "example_exact_match": 0.22,
+        "numeric_field_accuracy": 0.8366666666666667,
+        "valid_first": 1.0
+      },
+      "t07_runs": [
+        {
+          "n": 50,
+          "example_exact_match": 0.16,
+          "numeric_field_accuracy": 0.83,
+          "valid_first": 1.0
+        },
+        {
+          "n": 50,
+          "example_exact_match": 0.2,
+          "numeric_field_accuracy": 0.82,
+          "valid_first": 0.98
+        },
+        {
+          "n": 50,
+          "example_exact_match": 0.22,
+          "numeric_field_accuracy": 0.8366666666666667,
+          "valid_first": 1.0
+        }
+      ],
+      "t07_identical_across_seeds": 0.42,
+      "t07_example_exact_match_mean": 0.19333333333333336,
+      "t07_example_exact_match_sd": 0.030550504633038933,
+      "t07_numeric_field_accuracy_mean": 0.8288888888888888,
+      "t07_numeric_field_accuracy_sd": 0.008388704928078635,
+      "t07_valid_first_mean": 0.9933333333333333,
+      "t07_valid_first_sd": 0.011547005383792526
     },
     "phi4-mini_latest": {
       "t0": {
@@ -408,7 +589,13 @@
           "valid_first": 1.0
         }
       ],
-      "t07_identical_across_seeds": 0.18
+      "t07_identical_across_seeds": 0.18,
+      "t07_example_exact_match_mean": 0.21333333333333335,
+      "t07_example_exact_match_sd": 0.030550504633038933,
+      "t07_numeric_field_accuracy_mean": 0.7766666666666667,
+      "t07_numeric_field_accuracy_sd": 0.009999999999999953,
+      "t07_valid_first_mean": 1.0,
+      "t07_valid_first_sd": 0.0
     },
     "qwen3_8b": {
       "t0": {
@@ -437,7 +624,13 @@
           "valid_first": 1.0
         }
       ],
-      "t07_identical_across_seeds": 0.94
+      "t07_identical_across_seeds": 0.94,
+      "t07_example_exact_match_mean": 0.28,
+      "t07_example_exact_match_sd": 0.01999999999999999,
+      "t07_numeric_field_accuracy_mean": 0.861111111111111,
+      "t07_numeric_field_accuracy_sd": 0.001924500897298733,
+      "t07_valid_first_mean": 1.0,
+      "t07_valid_first_sd": 0.0
     }
   },
   "other": {
@@ -465,6 +658,77 @@
       "n_gold_values": 293,
       "n_gold_nulls": 1201,
       "parsed": 0.9477911646586346
+    },
+    "timing_llama3.2_3b-instruct-q5_K_M": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.13253012048192772,
+      "numeric_exact_match": 0.1927710843373494,
+      "field_accuracy": {
+        "fiscal_year_end": 0.5863453815261044,
+        "currency": 0.7469879518072289,
+        "unit": 0.570281124497992,
+        "revenue": 0.5381526104417671,
+        "net_income": 0.3493975903614458,
+        "operating_income": 0.44176706827309237,
+        "diluted_eps": 0.7108433734939759,
+        "total_assets": 0.7751004016064257,
+        "cash_and_equivalents": 0.7309236947791165
+      },
+      "numeric_field_accuracy": 0.5910307898259706,
+      "value_recall": 0.3515358361774744,
+      "null_precision": 0.9948979591836735,
+      "null_recall": 0.649458784346378,
+      "hallucination_rate": 0.350541215653622,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 1.7933130000019446,
+      "latency_p95_s": 2.530518150201533,
+      "ttft_p50_s": 0.4263512500037905,
+      "ttft_p95_s": 1.0818663831800222,
+      "decode_tok_per_s_mean": 94.24958725380301,
+      "prompt_tokens_mean": 836.5943775100402,
+      "peak_ollama_rss_mb": 3367.0,
+      "ollama_ps_size_mb": 3527,
+      "quant": "Q5_K_M",
+      "params": "3.2B",
+      "model": "llama3.2:3b-instruct-q5_K_M",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.6744186046511628,
+          "value_recall": NaN,
+          "hallucination_rate": 0.1511627906976744
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.05555555555555555,
+          "value_recall": 0.09090909090909091,
+          "hallucination_rate": 0.11627906976744186
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.0,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.2987012987012987
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.10833333333333334,
+          "value_recall": 0.5443037974683544,
+          "hallucination_rate": 0.4697508896797153
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.09259259259259259,
+          "value_recall": 0.14150943396226415,
+          "hallucination_rate": 0.38990825688073394
+        }
+      },
+      "identical_to_main": 1.0
     },
     "timing_llama3.2_3b-instruct-q8_0": {
       "n": 249,
@@ -534,7 +798,8 @@
           "value_recall": 0.1509433962264151,
           "hallucination_rate": 0.3486238532110092
         }
-      }
+      },
+      "identical_to_main": 1.0
     },
     "timing_llama3.2_latest": {
       "n": 249,
@@ -604,7 +869,79 @@
           "value_recall": 0.10377358490566038,
           "hallucination_rate": 0.3440366972477064
         }
-      }
+      },
+      "identical_to_main": 1.0
+    },
+    "timing_mistral_7b-instruct": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.24096385542168675,
+      "numeric_exact_match": 0.46184738955823296,
+      "field_accuracy": {
+        "fiscal_year_end": 0.5502008032128514,
+        "currency": 0.6586345381526104,
+        "unit": 0.6867469879518072,
+        "revenue": 0.8433734939759037,
+        "net_income": 0.7389558232931727,
+        "operating_income": 0.8835341365461847,
+        "diluted_eps": 0.8514056224899599,
+        "total_assets": 0.8674698795180723,
+        "cash_and_equivalents": 0.8795180722891566
+      },
+      "numeric_field_accuracy": 0.8440428380187416,
+      "value_recall": 0.7235494880546075,
+      "null_precision": 0.997148288973384,
+      "null_recall": 0.8734388009991674,
+      "hallucination_rate": 0.12656119900083265,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 3.237480207986664,
+      "latency_p95_s": 5.615447667206172,
+      "ttft_p50_s": 1.149543666979298,
+      "ttft_p95_s": 3.410937492002266,
+      "decode_tok_per_s_mean": 56.115405324995585,
+      "prompt_tokens_mean": 1033.7469879518073,
+      "peak_ollama_rss_mb": 5329.1,
+      "ollama_ps_size_mb": 5682,
+      "quant": "Q4_K_M",
+      "params": "7.2B",
+      "model": "mistral:7b-instruct",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.6976744186046512,
+          "value_recall": NaN,
+          "hallucination_rate": 0.08139534883720931
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.4444444444444444,
+          "value_recall": 0.6363636363636364,
+          "hallucination_rate": 0.03488372093023256
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.0,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.22077922077922077
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.4666666666666667,
+          "value_recall": 0.8607594936708861,
+          "hallucination_rate": 0.14056939501779359
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.3888888888888889,
+          "value_recall": 0.5849056603773585,
+          "hallucination_rate": 0.14678899082568808
+        }
+      },
+      "identical_to_main": 1.0
     },
     "timing_phi4-mini_latest": {
       "n": 249,
@@ -674,7 +1011,8 @@
           "value_recall": 0.018867924528301886,
           "hallucination_rate": 0.0871559633027523
         }
-      }
+      },
+      "identical_to_main": 1.0
     },
     "timing_qwen3_8b": {
       "n": 249,
@@ -744,7 +1082,8 @@
           "value_recall": 0.8867924528301887,
           "hallucination_rate": 0.1834862385321101
         }
-      }
+      },
+      "identical_to_main": 1.0
     }
   }
 }

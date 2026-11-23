@@ -1,4 +1,13 @@
 {
+  "main_llama3.2_3b-instruct-q5_K_M": {
+    "wrong_cell": 58,
+    "halluc_copied": 134,
+    "halluc_invented": 287,
+    "other": 100,
+    "sign": 11,
+    "unit_conversion": 17,
+    "missed": 4
+  },
   "main_llama3.2_3b-instruct-q8_0": {
     "wrong_cell": 57,
     "halluc_copied": 115,
@@ -16,6 +25,15 @@
     "unit_conversion": 30,
     "missed": 8,
     "sign": 7
+  },
+  "main_mistral_7b-instruct": {
+    "halluc_invented": 25,
+    "wrong_cell": 55,
+    "halluc_copied": 127,
+    "unit_conversion": 12,
+    "other": 5,
+    "missed": 3,
+    "sign": 6
   },
   "main_phi4-mini_latest": {
     "unit_conversion": 38,

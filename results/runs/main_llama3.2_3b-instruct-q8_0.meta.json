@@ -1,0 +1,32 @@
+{
+  "tag": "main_llama3.2_3b-instruct-q8_0",
+  "model": "llama3.2:3b-instruct-q8_0",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 12378.7,
+  "api_ps": [
+    {
+      "name": "llama3.2:3b-instruct-q8_0",
+      "model": "llama3.2:3b-instruct-q8_0",
+      "size": 4798183424,
+      "digest": "e410b836fe6132b8c5e09bd83156dab0ce2c19f371e0bce2d77e993f8a65241a",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q8_0"
+      },
+      "expires_at": "2026-11-21T23:30:06.670184+05:30",
+      "size_vram": 4798183424,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 550.3
+}

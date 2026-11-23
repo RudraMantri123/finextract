@@ -1,0 +1,32 @@
+{
+  "tag": "temp_phi4-mini_latest_t07_s2",
+  "model": "phi4-mini:latest",
+  "n": 50,
+  "temperature": 0.7,
+  "seed": 2,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 7757.2,
+  "api_ps": [
+    {
+      "name": "phi4-mini:latest",
+      "model": "phi4-mini:latest",
+      "size": 4094235648,
+      "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-22T00:02:01.733271+05:30",
+      "size_vram": 4094235648,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 597.6
+}

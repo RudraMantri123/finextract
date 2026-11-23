@@ -1,0 +1,32 @@
+{
+  "tag": "timing_mistral_7b-instruct",
+  "model": "mistral:7b-instruct",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 5329.1,
+  "api_ps": [
+    {
+      "name": "mistral:7b-instruct",
+      "model": "mistral:7b-instruct",
+      "size": 5957502976,
+      "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "7.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-23T13:25:32.502864+05:30",
+      "size_vram": 5957502976,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 888.8
+}

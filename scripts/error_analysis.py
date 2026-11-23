@@ -42,14 +42,13 @@ def classify(pv, gv, passage_numbers: set[float]) -> str:
     return "wrong_cell" if in_passage else "other"
 
 
-def main() -> None:
+def analyze() -> dict[str, collections.Counter]:
+    """Error-kind counts per main/noschema run, keyed by run tag."""
     passages = {}
     for line in open(ROOT / "data" / "processed" / "test.jsonl", encoding="utf-8"):
         r = json.loads(line)
         passages[r["id"]] = r["passage"]
-    out = {}
-    print("| run | errors | " + " | ".join(KINDS) + " |")
-    print("|---|---:|" + "---:|" * len(KINDS))
+    out: dict[str, collections.Counter] = {}
     for path in sorted((ROOT / "results" / "runs").glob("*.jsonl")):
         if not (path.stem.startswith("main_") or path.stem.startswith("noschema_")):
             continue
@@ -61,10 +60,18 @@ def main() -> None:
             for f in NUMERIC_FIELDS:
                 if not values_equal(pred[f], r["gold"][f]):
                     c[classify(pred[f], r["gold"][f], nums)] += 1
-        total = sum(c.values())
-        out[path.stem] = dict(c)
-        print(f"| {path.stem} | {total} | " + " | ".join(str(c[k]) for k in KINDS) + " |")
-    (ROOT / "results" / "error_analysis.json").write_text(json.dumps(out, indent=2))
+        out[path.stem] = c
+    return out
+
+
+def main() -> None:
+    out = analyze()
+    print("| run | errors | " + " | ".join(KINDS) + " |")
+    print("|---|---:|" + "---:|" * len(KINDS))
+    for tag, c in out.items():
+        print(f"| {tag} | {sum(c.values())} | " + " | ".join(str(c[k]) for k in KINDS) + " |")
+    path = ROOT / "results" / "error_analysis.json"
+    path.write_text(json.dumps({k: dict(v) for k, v in out.items()}, indent=2))
 
 
 if __name__ == "__main__":

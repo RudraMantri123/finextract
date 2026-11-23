@@ -1,0 +1,32 @@
+{
+  "tag": "noschema_llama3.2_latest",
+  "model": "llama3.2:latest",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "none",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 5849.3,
+  "api_ps": [
+    {
+      "name": "llama3.2:latest",
+      "model": "llama3.2:latest",
+      "size": 3395661824,
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-21T23:41:15.204526+05:30",
+      "size_vram": 3395661824,
+      "context_length": 8192
+    }
+  ],
+  "wall_clock_s": 667.1
+}

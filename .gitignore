@@ -11,7 +11,7 @@ data/raw/
 data/interim/
 
 # fine-tuning outputs (adapters, checkpoints, DPO pairs)
-runs/
+/runs/
 data/dpo/
 *.safetensors
 *.gguf
