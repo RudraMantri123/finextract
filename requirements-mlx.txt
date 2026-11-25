@@ -1,0 +1,8 @@
+# Apple-silicon fine-tuning path (MLX). Installed into the main .venv on top of requirements.txt.
+# Versions pinned to what the measured runs in docs/FINETUNE.md used.
+mlx==0.32.4
+mlx-lm==0.32.2
+mlx-lm-lora==5.10.2   # DPO trainer (mlx_lm_lora.trainer.dpo_trainer)
+matplotlib==3.11.2    # training-curve PNGs
+# GGUF export (separate venv, see docs/FINETUNE.md): llama.cpp checked out at commit b1b770d90
+# (= Homebrew llama.cpp 1.0.0, build 12359) and its requirements/requirements-convert_hf_to_gguf.txt.

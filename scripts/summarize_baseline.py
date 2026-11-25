@@ -37,6 +37,13 @@ DISPLAY = {
     "qwen3_8b": ("qwen3 8B", "qwen3:8b"),
     "mistral_7b-instruct": ("mistral 7B", "mistral:7b"),
 }
+# fine-tuned Qwen3-8B variants (docs/FINETUNE.md): only added to the README results table;
+# the docs/BASELINE.md tables stay baseline-only. Same Ollama runner, subset and settings.
+FT_DISPLAY = {
+    "finextract-qwen3-8b-ctrl": ("qwen3 8B, MLX 4-bit base -> GGUF, untuned control", "control"),
+    "finextract-qwen3-8b-sft": ("qwen3 8B + QLoRA SFT", "SFT"),
+    "finextract-qwen3-8b-dpo": ("qwen3 8B + QLoRA SFT + DPO", "SFT+DPO"),
+}
 QUANT_KEYS = ["llama3.2_latest", "llama3.2_3b-instruct-q5_K_M", "llama3.2_3b-instruct-q8_0"]
 VARIANT_ORDER = ["table", "table_prior_year", "narrative", "narrative_prior_year", "distractor"]
 FIELD_HEADER = {"cash_and_equivalents": "cash"}
@@ -112,13 +119,14 @@ def replace_blocks(text: str, blocks: dict[str, str]) -> str:
 
 
 def label(key: str, s: dict) -> str:
-    return f"{DISPLAY[key][0]} ({s['quant']})"
+    return f"{(DISPLAY | FT_DISPLAY)[key][0]} ({s['quant']})"
 
 
 def doc_tables(main: dict, timing: dict, temperature: dict, errors: dict) -> dict[str, str]:
     """Doc tables keyed by block name. ``main``/``timing`` map run key -> summarize() output,
     ``temperature`` maps run key -> temperature summary, ``errors`` maps run key -> error Counter."""
     keys = [k for k in DISPLAY if k in main]
+    readme_keys = keys + [k for k in FT_DISPLAY if k in main]
     pct, num = (lambda x: fmt(x)), (lambda x, nd=2: fmt(x, False, nd))
     t: dict[str, str] = {}
 
@@ -148,7 +156,7 @@ def doc_tables(main: dict, timing: dict, temperature: dict, errors: dict) -> dic
             + [pct(s["null_recall"]), pct(s["hallucination_rate"])]
             + [f"{num(lat(k).get('latency_p50_s'))} / {num(lat(k).get('latency_p95_s'))}"]
             + [num(lat(k).get("decode_tok_per_s_mean"), 1), str(lat(k).get("ollama_ps_size_mb") or "n/a")]
-            for k in keys
+            for k in readme_keys
         ],
     )
     t["accuracy"] = md_table(
@@ -425,6 +433,13 @@ def main() -> None:
         blocks = doc_tables(main_by_key, timing_by_key, out["temperature"], errors)
         for doc in (ROOT / "README.md", ROOT / "docs" / "BASELINE.md"):
             doc.write_text(replace_blocks(doc.read_text(encoding="utf-8"), blocks), encoding="utf-8")
+        if any(k in main_by_key for k in FT_DISPLAY):  # fine-tuning tables in docs/FINETUNE.md
+            from summarize_finetune import build
+
+            ft_summary, ft_blocks = build()
+            (ROOT / "results" / "finetune_summary.json").write_text(json.dumps(ft_summary, indent=2))
+            doc = ROOT / "docs" / "FINETUNE.md"
+            doc.write_text(replace_blocks(doc.read_text(encoding="utf-8"), ft_blocks), encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,430 @@
+{
+  "main": {
+    "qwen3_8b": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.24497991967871485,
+      "numeric_exact_match": 0.5100401606425703,
+      "field_accuracy": {
+        "fiscal_year_end": 0.5020080321285141,
+        "currency": 0.6144578313253012,
+        "unit": 0.6706827309236948,
+        "revenue": 0.7991967871485943,
+        "net_income": 0.7911646586345381,
+        "operating_income": 0.7911646586345381,
+        "diluted_eps": 0.9116465863453815,
+        "total_assets": 0.9317269076305221,
+        "cash_and_equivalents": 0.9236947791164659
+      },
+      "numeric_field_accuracy": 0.85809906291834,
+      "value_recall": 0.8361774744027304,
+      "null_precision": 0.9990366088631984,
+      "null_recall": 0.8634471273938384,
+      "hallucination_rate": 0.13655287260616153,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 3.699919582984876,
+      "latency_p95_s": 18.206052134011404,
+      "ttft_p50_s": 1.4947584579931572,
+      "ttft_p95_s": 5.178883716819109,
+      "decode_tok_per_s_mean": 40.21526138616503,
+      "prompt_tokens_mean": 939.8353413654619,
+      "peak_ollama_rss_mb": 12805.5,
+      "ollama_ps_size_mb": 6250,
+      "quant": "Q4_K_M",
+      "params": "8.2B",
+      "model": "qwen3:8b",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.813953488372093,
+          "value_recall": NaN,
+          "hallucination_rate": 0.05813953488372093
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.0,
+          "value_recall": 0.18181818181818182,
+          "hallucination_rate": 0.03488372093023256
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.0,
+          "value_recall": 0.0,
+          "hallucination_rate": 0.2077922077922078
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.5583333333333333,
+          "value_recall": 0.930379746835443,
+          "hallucination_rate": 0.1601423487544484
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.46296296296296297,
+          "value_recall": 0.8867924528301887,
+          "hallucination_rate": 0.1834862385321101
+        }
+      }
+    },
+    "finextract-qwen3-8b-ctrl": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.26506024096385544,
+      "numeric_exact_match": 0.5823293172690763,
+      "field_accuracy": {
+        "fiscal_year_end": 0.4939759036144578,
+        "currency": 0.6144578313253012,
+        "unit": 0.6706827309236948,
+        "revenue": 0.8674698795180723,
+        "net_income": 0.8072289156626506,
+        "operating_income": 0.8353413654618473,
+        "diluted_eps": 0.927710843373494,
+        "total_assets": 0.9196787148594378,
+        "cash_and_equivalents": 0.927710843373494
+      },
+      "numeric_field_accuracy": 0.8808567603748326,
+      "value_recall": 0.8703071672354948,
+      "null_precision": 0.9990583804143126,
+      "null_recall": 0.8834304746044963,
+      "hallucination_rate": 0.11656952539550375,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 4.1174569580180105,
+      "latency_p95_s": 6.777657925017411,
+      "ttft_p50_s": 1.9791058750124648,
+      "ttft_p95_s": 4.585621083388105,
+      "decode_tok_per_s_mean": 44.185100525728394,
+      "prompt_tokens_mean": 939.8353413654619,
+      "peak_ollama_rss_mb": 6220.7,
+      "ollama_ps_size_mb": null,
+      "quant": null,
+      "params": null,
+      "model": "finextract-qwen3-8b-ctrl",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 0.8604651162790697,
+          "value_recall": NaN,
+          "hallucination_rate": 0.05426356589147287
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.6666666666666666,
+          "value_recall": 0.8636363636363636,
+          "hallucination_rate": 0.03488372093023256
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.07142857142857142,
+          "value_recall": 0.14285714285714285,
+          "hallucination_rate": 0.22077922077922077
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.6166666666666667,
+          "value_recall": 0.9430379746835443,
+          "hallucination_rate": 0.12099644128113879
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.3888888888888889,
+          "value_recall": 0.8113207547169812,
+          "hallucination_rate": 0.1743119266055046
+        }
+      }
+    },
+    "finextract-qwen3-8b-sft": {
+      "n": 249,
+      "invalid_final": 0,
+      "example_exact_match": 0.714859437751004,
+      "numeric_exact_match": 0.7871485943775101,
+      "field_accuracy": {
+        "fiscal_year_end": 0.8795180722891566,
+        "currency": 0.8795180722891566,
+        "unit": 0.8473895582329317,
+        "revenue": 0.9196787148594378,
+        "net_income": 0.8955823293172691,
+        "operating_income": 0.9598393574297188,
+        "diluted_eps": 0.9759036144578314,
+        "total_assets": 0.9759036144578314,
+        "cash_and_equivalents": 0.963855421686747
+      },
+      "numeric_field_accuracy": 0.9484605087014726,
+      "value_recall": 0.9692832764505119,
+      "null_precision": 0.9991181657848325,
+      "null_recall": 0.9433805162364696,
+      "hallucination_rate": 0.05661948376353039,
+      "n_gold_values": 293,
+      "n_gold_nulls": 1201,
+      "valid_first": 1.0,
+      "valid_final": 1.0,
+      "retries": 0,
+      "latency_p50_s": 3.5143145000038203,
+      "latency_p95_s": 6.250387633789797,
+      "ttft_p50_s": 1.9595876669918653,
+      "ttft_p95_s": 4.500454149604775,
+      "decode_tok_per_s_mean": 46.079303667815275,
+      "prompt_tokens_mean": 939.8353413654619,
+      "peak_ollama_rss_mb": 5964.9,
+      "ollama_ps_size_mb": null,
+      "quant": null,
+      "params": null,
+      "model": "finextract-qwen3-8b-sft",
+      "by_variant": {
+        "distractor": {
+          "n": 43,
+          "numeric_exact_match": 1.0,
+          "value_recall": NaN,
+          "hallucination_rate": 0.0
+        },
+        "narrative": {
+          "n": 18,
+          "numeric_exact_match": 0.9444444444444444,
+          "value_recall": 1.0,
+          "hallucination_rate": 0.011627906976744186
+        },
+        "narrative_prior_year": {
+          "n": 14,
+          "numeric_exact_match": 0.2857142857142857,
+          "value_recall": 0.8571428571428571,
+          "hallucination_rate": 0.12987012987012986
+        },
+        "table": {
+          "n": 120,
+          "numeric_exact_match": 0.775,
+          "value_recall": 0.9746835443037974,
+          "hallucination_rate": 0.06761565836298933
+        },
+        "table_prior_year": {
+          "n": 54,
+          "numeric_exact_match": 0.7222222222222222,
+          "value_recall": 0.9622641509433962,
+          "hallucination_rate": 0.0871559633027523
+        }
+      }
+    }
+  },
+  "latency_source": {
+    "qwen3_8b": "timing",
+    "finextract-qwen3-8b-ctrl": "main",
+    "finextract-qwen3-8b-sft": "main"
+  },
+  "bootstrap": [
+    {
+      "a": "qwen3_8b",
+      "b": "finextract-qwen3-8b-ctrl",
+      "question": "conversion path (control vs library GGUF)",
+      "numeric_field_accuracy": {
+        "diff": 0.022757697456492587,
+        "ci_low": 0.008032128514056214,
+        "ci_high": 0.0381526104417671,
+        "n": 249,
+        "n_boot": 10000,
+        "b_higher": 36,
+        "b_lower": 16,
+        "tied": 197
+      },
+      "hallucination_rate": {
+        "diff": -0.01998334721065778,
+        "ci_low": -0.036073825503355694,
+        "ci_high": -0.005847953216374269,
+        "n": 249,
+        "n_boot": 10000,
+        "b_higher": 8,
+        "b_lower": 19,
+        "tied": 222
+      },
+      "numeric_exact_match": {
+        "diff": 0.07228915662650603,
+        "ci_low": 0.032128514056224855,
+        "ci_high": 0.11646586345381527,
+        "n": 249,
+        "n_boot": 10000,
+        "b_higher": 24,
+        "b_lower": 6,
+        "tied": 219
+      }
+    },
+    {
+      "a": "finextract-qwen3-8b-ctrl",
+      "b": "finextract-qwen3-8b-sft",
+      "question": "SFT vs base (both via the same conversion path)",
+      "numeric_field_accuracy": {
+        "diff": 0.06760374832663996,
+        "ci_low": 0.05153949129852753,
+        "ci_high": 0.08567603748326647,
+        "n": 249,
+        "n_boot": 10000,
+        "b_higher": 67,
+        "b_lower": 0,
+        "tied": 182
+      },
+      "hallucination_rate": {
+        "diff": -0.05995004163197336,
+        "ci_low": -0.0783337194608256,
+        "ci_high": -0.04412989175686928,
+        "n": 249,
+        "n_boot": 10000,
+        "b_higher": 0,
+        "b_lower": 55,
+        "tied": 194
+      },
+      "numeric_exact_match": {
+        "diff": 0.20481927710843373,
+        "ci_low": 0.15662650602409633,
+        "ci_high": 0.2570281124497992,
+        "n": 249,
+        "n_boot": 10000,
+        "b_higher": 51,
+        "b_lower": 0,
+        "tied": 198
+      }
+    },
+    {
+      "a": "qwen3_8b",
+      "b": "finextract-qwen3-8b-sft",
+      "question": "SFT vs the baseline qwen3:8b",
+      "numeric_field_accuracy": {
+        "diff": 0.09036144578313254,
+        "ci_low": 0.07161981258366801,
+        "ci_high": 0.1097891566265058,
+        "n": 249,
+        "n_boot": 10000,
+        "b_higher": 93,
+        "b_lower": 1,
+        "tied": 155
+      },
+      "hallucination_rate": {
+        "diff": -0.07993338884263114,
+        "ci_low": -0.10205891545553994,
+        "ci_high": -0.059800664451827246,
+        "n": 249,
+        "n_boot": 10000,
+        "b_higher": 0,
+        "b_lower": 68,
+        "tied": 181
+      },
+      "numeric_exact_match": {
+        "diff": 0.27710843373493976,
+        "ci_low": 0.22088353413654616,
+        "ci_high": 0.33333333333333337,
+        "n": 249,
+        "n_boot": 10000,
+        "b_higher": 70,
+        "b_lower": 1,
+        "tied": 178
+      }
+    }
+  ],
+  "errors": {
+    "qwen3_8b": {
+      "other": 19,
+      "halluc_invented": 50,
+      "halluc_copied": 114,
+      "unit_conversion": 4,
+      "wrong_cell": 22,
+      "missed": 1,
+      "sign": 2
+    },
+    "finextract-qwen3-8b-ctrl": {
+      "halluc_copied": 133,
+      "unit_conversion": 6,
+      "wrong_cell": 27,
+      "missed": 1,
+      "other": 2,
+      "halluc_invented": 7,
+      "sign": 2
+    },
+    "finextract-qwen3-8b-sft": {
+      "halluc_copied": 68,
+      "unit_conversion": 2,
+      "missed": 1,
+      "wrong_cell": 6
+    }
+  },
+  "meta_null_behaviour": {
+    "qwen3_8b": {
+      "fiscal_year_end": {
+        "gold_null": 121,
+        "filled_when_null": 121,
+        "gold_value": 128,
+        "missed": 0,
+        "wrong_value": 3
+      },
+      "currency": {
+        "gold_null": 96,
+        "filled_when_null": 96,
+        "gold_value": 153,
+        "missed": 0,
+        "wrong_value": 0
+      },
+      "unit": {
+        "gold_null": 106,
+        "filled_when_null": 81,
+        "gold_value": 143,
+        "missed": 0,
+        "wrong_value": 1
+      }
+    },
+    "finextract-qwen3-8b-ctrl": {
+      "fiscal_year_end": {
+        "gold_null": 121,
+        "filled_when_null": 121,
+        "gold_value": 128,
+        "missed": 0,
+        "wrong_value": 5
+      },
+      "currency": {
+        "gold_null": 96,
+        "filled_when_null": 96,
+        "gold_value": 153,
+        "missed": 0,
+        "wrong_value": 0
+      },
+      "unit": {
+        "gold_null": 106,
+        "filled_when_null": 82,
+        "gold_value": 143,
+        "missed": 0,
+        "wrong_value": 0
+      }
+    },
+    "finextract-qwen3-8b-sft": {
+      "fiscal_year_end": {
+        "gold_null": 121,
+        "filled_when_null": 30,
+        "gold_value": 128,
+        "missed": 0,
+        "wrong_value": 0
+      },
+      "currency": {
+        "gold_null": 96,
+        "filled_when_null": 29,
+        "gold_value": 153,
+        "missed": 1,
+        "wrong_value": 0
+      },
+      "unit": {
+        "gold_null": 106,
+        "filled_when_null": 37,
+        "gold_value": 143,
+        "missed": 1,
+        "wrong_value": 0
+      }
+    }
+  },
+  "transitions_numeric_exact": {
+    "control -> SFT": {
+      "both_right": 145,
+      "both_wrong": 53,
+      "fixed": 51
+    }
+  }
+}

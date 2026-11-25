@@ -1,8 +1,8 @@
 # FinExtract
 
 Structured JSON extraction of financial figures from messy SEC 10-K text,
-with labels taken from SEC XBRL, a measured local small-model baseline, and
-ready-to-run QLoRA SFT + DPO scripts for Qwen3-8B.
+with labels taken from SEC XBRL, a measured local small-model baseline, and a
+measured QLoRA SFT of Qwen3-8B on Apple silicon (MLX).
 
 ## What and why
 
@@ -28,9 +28,11 @@ FinExtract provides:
    invalid output: accuracy, null/refusal precision-recall, latency, tokens/s,
    memory, temperature variance and a quantisation comparison:
    [docs/BASELINE.md](docs/BASELINE.md).
-3. **Fine-tuning scripts** (not yet run): Qwen3-8B 4-bit QLoRA SFT, DPO pairs
-   sampled from the SFT model and ranked by the task metric, DPO training, and
-   an evaluator that reuses the baseline's test subset and metrics.
+3. **Fine-tuning** of Qwen3-8B on a laptop (MLX): QLoRA SFT, exported to GGUF
+   Q4_K_M and evaluated with the unchanged baseline runner against an untuned
+   control that went through the same export path. DPO pairs were built from
+   the SFT model's own samples; DPO training was stopped at 31% and is **not
+   evaluated**. [docs/FINETUNE.md](docs/FINETUNE.md).
 
 ## Results (measured)
 
@@ -57,7 +59,19 @@ paired bootstrap 95% CI excludes 0), see docs/BASELINE.md.
 
 Dataset: 3,178 examples (train 2,121 / val 376 / test 681; 39 / 7 / 13 companies).
 Manual audit of 30 random test examples: 0 wrong numeric labels or nulls, 1 debatable
-`fiscal_year_end` (see docs/DATASET.md). Fine-tuned Qwen3-8B results: not measured yet.
+`fiscal_year_end` (see docs/DATASET.md). 
+
+Fine-tuned Qwen3-8B (same 249 examples, same runner; paired bootstrap 95% CI vs
+the untuned control, details in [docs/FINETUNE.md](docs/FINETUNE.md)):
+
+| model | exact (6 numeric) | numeric field acc | hallucination |
+|---|---:|---:|---:|
+| qwen3:8b (Ollama library) | 51.0% | 85.8% | 13.7% |
+| control (MLX 4-bit -> GGUF, untuned) | 58.2% | 88.1% | 11.7% |
+| SFT (QLoRA) | **78.7%** | **94.8%** | **5.7%** |
+| SFT - control | +20.5 pts [+15.7, +25.7] | +6.8 pts [+5.2, +8.6] | -6.0 pts [-7.8, -4.4] |
+
+DPO: not measured (training stopped at 166 of 536 micro-steps).
 
 ## Repository layout
 
@@ -74,6 +88,8 @@ src/finextract/
   prompts.py      the extraction prompt (shared by baseline and fine-tuning)
   run_ollama.py   baseline runner (schema format, validation, one retry, timings, memory)
   metrics.py      exact match, null precision/recall, hallucination, latency percentiles
+  chatfmt.py      the exact Ollama qwen3 chat string (used for training and sampling)
+  prefs.py        task-metric scoring of samples -> DPO (chosen, rejected) pairs
 scripts/
   run_baseline.sh         all baseline runs used in docs/BASELINE.md
   run_baseline_followup.sh  timing/memory pass (each model loaded alone)
@@ -81,6 +97,14 @@ scripts/
   error_analysis.py       error taxonomy for the main runs
   dataset_stats.py        counts / coverage in docs/DATASET.md
   audit_sample.py         prints the random audit sample
+  run_finetune_mac.sh     the MLX fine-tuning pipeline, in order
+  mlx_sft.py              QLoRA SFT on Apple silicon (mlx-lm), val-loss selection
+  mlx_dpo_pairs.py        sample the SFT model, score, build DPO pairs
+  mlx_dpo.py              DPO on the SFT adapter (mlx-lm-lora), SFT model as reference
+  export_ollama.py        fuse + dequantise -> GGUF Q4_K_M -> ollama create
+  check_prompt_render.py  checks chatfmt against the live Ollama server
+  summarize_finetune.py   docs/FINETUNE.md tables + paired bootstrap
+  plot_training.py        docs/img/sft_loss.png
   train_sft_qlora.py      QLoRA SFT (TRL + PEFT)      [GPU, untested here]
   make_dpo_pairs.py       sample + rank -> DPO pairs  [GPU, untested here]
   train_dpo.py            DPO on the SFT adapter      [GPU, untested here]
@@ -117,7 +141,13 @@ caffeinate -i scripts/run_baseline.sh && scripts/run_baseline_followup.sh   # ac
 
 Set `FINEXTRACT_SEC_UA` to your own contact string if you rebuild from scratch.
 
-## Fine-tuning (Colab / Kaggle, not run yet)
+## Fine-tuning
+
+The run reported in [docs/FINETUNE.md](docs/FINETUNE.md) used the Apple-silicon
+MLX path: `scripts/run_finetune_mac.sh` (`mlx_sft.py`, `mlx_dpo_pairs.py`,
+`mlx_dpo.py`, `export_ollama.py`, then `finextract.run_ollama`).
+
+### CUDA path (Colab / Kaggle, not run)
 
 The scripts below were written and syntax-checked on a Mac without a CUDA GPU;
 **none of them has been executed**, so expect to fix version drift on first

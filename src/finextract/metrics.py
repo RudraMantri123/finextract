@@ -14,6 +14,7 @@ Equality rules (stated in docs/BASELINE.md):
 from __future__ import annotations
 
 import math
+import random
 import statistics
 from collections.abc import Iterable
 
@@ -113,4 +114,65 @@ def latency_summary(rows: list[dict]) -> dict:
         "ttft_p95_s": percentile(ttft, 95),
         "decode_tok_per_s_mean": statistics.fmean(tps) if tps else math.nan,
         "prompt_tokens_mean": statistics.fmean(ptoks) if ptoks else math.nan,
+    }
+
+
+def example_counts(pred: dict | None, gold: dict) -> dict:
+    """Per-example counts behind the numeric metrics (invalid output = all-null, as in :func:`score`)."""
+    pred = pred or {f: None for f in ALL_FIELDS}
+    gold_null = [f for f in NUMERIC_FIELDS if gold.get(f) is None]
+    return {
+        "numeric_correct": sum(values_equal(pred.get(f), gold.get(f)) for f in NUMERIC_FIELDS),
+        "numeric_total": len(NUMERIC_FIELDS),
+        "gold_null": len(gold_null),
+        "hallucinated": sum(pred.get(f) is not None for f in gold_null),
+    }
+
+
+def paired_bootstrap(
+    a: list[tuple[float, float]],
+    b: list[tuple[float, float]],
+    n_boot: int = 10_000,
+    seed: int = 0,
+    alpha: float = 0.05,
+) -> dict:
+    """Paired bootstrap of a ratio-of-sums metric, difference b - a.
+
+    ``a[i]`` and ``b[i]`` are (numerator, denominator) for the same example
+    under two systems, e.g. (numeric fields correct, 6) for numeric field
+    accuracy or (hallucinated, gold-null fields) for the hallucination rate.
+    Examples are resampled with replacement and the metric difference is
+    recomputed on each resample; the CI is the percentile interval.
+    """
+    if len(a) != len(b) or not a:
+        raise ValueError("a and b must be non-empty and paired")
+
+    def ratio(xs, idx):
+        num = sum(xs[i][0] for i in idx)
+        den = sum(xs[i][1] for i in idx)
+        return num / den if den else math.nan
+
+    n = len(a)
+    full = range(n)
+    diff = ratio(b, full) - ratio(a, full)
+    rng = random.Random(seed)
+    diffs = []
+    for _ in range(n_boot):
+        idx = [rng.randrange(n) for _ in range(n)]
+        d = ratio(b, idx) - ratio(a, idx)
+        if d == d:  # skip NaN (resample without any denominator)
+            diffs.append(d)
+    diffs.sort()
+    lo = percentile(diffs, 100 * alpha / 2)
+    hi = percentile(diffs, 100 * (1 - alpha / 2))
+    per_ex = [(b[i][0] / b[i][1] if b[i][1] else 0) - (a[i][0] / a[i][1] if a[i][1] else 0) for i in full]
+    return {
+        "diff": diff,
+        "ci_low": lo,
+        "ci_high": hi,
+        "n": n,
+        "n_boot": len(diffs),
+        "b_higher": sum(d > 0 for d in per_ex),
+        "b_lower": sum(d < 0 for d in per_ex),
+        "tied": sum(d == 0 for d in per_ex),
     }

@@ -8,8 +8,8 @@ where the dataset was built; see README "Fine-tuning" for the exact commands.
 
 Each example becomes a chat: system prompt + user (target fiscal year +
 passage) -> assistant (canonical JSON target). Loss is computed on the
-assistant completion only. Qwen3's thinking mode is disabled in the template,
-matching how the model is prompted at inference.
+assistant completion only. Qwen3's thinking mode is disabled exactly as Ollama
+does it for the baseline's think=false requests (finextract.chatfmt.render_prompt).
 """
 
 from __future__ import annotations
@@ -27,7 +27,8 @@ from trl import SFTConfig, SFTTrainer
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from finextract.prompts import messages, target_json  # noqa: E402
+from finextract.chatfmt import example_prompt  # noqa: E402
+from finextract.prompts import target_json  # noqa: E402
 
 END_OF_TURN = "<|im_end|>"  # Qwen chat format
 
@@ -39,13 +40,8 @@ def load_rows(split: str) -> list[dict]:
 def to_prompt_completion(rows: list[dict], tok) -> Dataset:
     prompts, completions = [], []
     for r in rows:
-        prompt = tok.apply_chat_template(
-            messages(r["passage"], r["fiscal_year"]),
-            tokenize=False,
-            add_generation_prompt=True,
-            enable_thinking=False,
-        )
-        prompts.append(prompt)
+        # same prompt string as the Ollama baseline and the MLX path (finextract.chatfmt)
+        prompts.append(example_prompt(r))
         completions.append(target_json(r["target"]) + END_OF_TURN + "\n")
     return Dataset.from_dict({"prompt": prompts, "completion": completions})
 

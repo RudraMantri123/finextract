@@ -16,3 +16,6 @@ data/dpo/
 *.safetensors
 *.gguf
 *.bin
+
+# local toolchain for GGUF export (llama.cpp checkout + its venv)
+.tools/

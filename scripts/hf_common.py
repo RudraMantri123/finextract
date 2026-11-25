@@ -11,8 +11,8 @@ from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+from finextract.chatfmt import example_prompt  # noqa: E402
 from finextract.metrics import values_equal  # noqa: E402
-from finextract.prompts import messages  # noqa: E402
 from finextract.schema import ALL_FIELDS, parse_extraction  # noqa: E402
 
 
@@ -49,12 +49,9 @@ def load_model(base: str, adapter: str | None, *, four_bit: bool = True):
 
 
 def prompt_text(tok, row: dict) -> str:
-    return tok.apply_chat_template(
-        messages(row["passage"], row["fiscal_year"]),
-        tokenize=False,
-        add_generation_prompt=True,
-        enable_thinking=False,
-    )
+    """The exact prompt Ollama renders for the baseline's think=false request (see chatfmt);
+    the HF ``enable_thinking=False`` template differs by one newline and the " /no_think" tag."""
+    return example_prompt(row)
 
 
 @torch.no_grad()

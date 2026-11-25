@@ -1,0 +1,12 @@
+{
+  "tag": "main_finextract-qwen3-8b-sft",
+  "model": "finextract-qwen3-8b-sft",
+  "n": 250,
+  "temperature": 0.0,
+  "seed": 0,
+  "format": "schema",
+  "num_ctx": 8192,
+  "peak_ollama_rss_mb": 5964.9,
+  "api_ps": [],
+  "wall_clock_s": 981.0
+}

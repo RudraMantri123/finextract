@@ -1,0 +1,8 @@
+{
+  "selected_checkpoint": "00179_adapters.safetensors",
+  "selected_update": 179,
+  "val_loss": 0.010958990082144737,
+  "early_stop": "no val improvement in 3 evaluations",
+  "train_wall_s": 81885.8,
+  "peak_mem_gb": 10.102728328
+}
